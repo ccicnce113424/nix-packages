@@ -553,7 +553,7 @@
     "rayburst-beta": {
         "cargoLock": {
             "src-tauri/Cargo.lock": [
-                "sha256-Md0NOlT0cNcY0pToEaXVpHa_DdhcjbTwhYJB432Geyw=/src-tauri/Cargo.lock",
+                "sha256-qHycDe5Y+vC1493vvN7eOHZBkBCObSm3D7jtgmyavg4=/src-tauri/Cargo.lock",
                 {}
             ]
         },
@@ -569,12 +569,12 @@
             "name": null,
             "owner": "AnInsomniacy",
             "repo": "rayburst",
-            "rev": "v4.1.3",
-            "sha256": "sha256-Md0NOlT0cNcY0pToEaXVpHa/DdhcjbTwhYJB432Geyw=",
+            "rev": "v4.1.4-beta.1",
+            "sha256": "sha256-qHycDe5Y+vC1493vvN7eOHZBkBCObSm3D7jtgmyavg4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v4.1.3"
+        "version": "v4.1.4-beta.1"
     },
     "splayer-kde-bar-lyc": {
         "cargoLock": null,
