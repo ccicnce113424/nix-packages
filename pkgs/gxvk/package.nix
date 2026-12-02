@@ -13,12 +13,12 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "gxvk";
-  version = "0.1";
+  version = "0.2-WIP";
   src = fetchFromGitHub {
     owner = "CkNoSFeRaTU";
     repo = "gxvk";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-s9y1JtBL237/iPMgzzbcJswC0p+5jzUj68EvCHoCMpI=";
+    hash = "sha256-ggcY7TEipUGccXUlZbU0uil1ip6cy40oDJXzDc52ULQ=";
     fetchSubmodules = true;
   };
 
