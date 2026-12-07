@@ -1,6 +1,7 @@
 {
   lib,
   rustPlatform,
+  aws-lc,
   fetchFromGitHub,
   nix-update-script,
   pkg-config,
@@ -51,6 +52,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   ];
 
   buildInputs = [
+    aws-lc
     glib
     gst_all_1.gstreamer
     gst_all_1.gst-plugins-base
