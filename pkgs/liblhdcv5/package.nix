@@ -2,7 +2,6 @@
   lib,
   stdenv,
   fetchFromGitHub,
-  fetchpatch2,
   rustPlatform,
   cargo,
   rustc,
@@ -19,9 +18,6 @@ stdenv.mkDerivation (finalAttrs: {
     tag = "v${finalAttrs.version}";
     hash = "sha256-/QxxscRrm6aFB8PZPtwkrXzoQn51lJXcp7fA4UCtjso=";
   };
-
-  patches = [
-  ];
 
   cargoRoot = "aosp";
   cargoDeps = rustPlatform.fetchCargoVendor {
