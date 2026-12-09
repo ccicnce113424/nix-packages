@@ -269,17 +269,17 @@
   };
   pipewire-bluez5-lhdc-git = {
     pname = "pipewire-bluez5-lhdc-git";
-    version = "b9ad682dbf4ff048141b12c0208fade3d30dba2d";
+    version = "603cb961f1ea831903fbcb58eb1f36fc60cc277e";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/pipewire/pipewire.git";
-      rev = "b9ad682dbf4ff048141b12c0208fade3d30dba2d";
+      rev = "603cb961f1ea831903fbcb58eb1f36fc60cc277e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-M2Wu0YkwbiYNM3RfXFHPFoikBdDI+Bx7GLHTYD3fqrY=";
+      sha256 = "sha256-rhF6N6y3o1StfmgO3M1uOWPEU4EhL85RP9ZL/oDUd3k=";
     };
-    date = "2026-12-07";
+    date = "2026-12-08";
   };
   pixes = {
     pname = "pixes";
