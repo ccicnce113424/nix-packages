@@ -197,15 +197,15 @@
   };
   nix-auth = {
     pname = "nix-auth";
-    version = "842071980b322fb6b438c20078d78d0e12b66b5c";
+    version = "f9bd1601e10c81d07c6cf408cfe751daebb6b7c3";
     src = fetchFromGitHub {
       owner = "numtide";
       repo = "nix-auth";
-      rev = "842071980b322fb6b438c20078d78d0e12b66b5c";
+      rev = "f9bd1601e10c81d07c6cf408cfe751daebb6b7c3";
       fetchSubmodules = false;
-      sha256 = "sha256-RMFsYOwEF29f/mj/zfm3ESdSe0aMkObLDamAw2e5dMw=";
+      sha256 = "sha256-WGfbb0gBBUB20WTNmXKU6ECi/7683OpKOPq58+gR7h8=";
     };
-    date = "2026-12-04";
+    date = "2026-12-08";
   };
   ntfsprogs-plus = {
     pname = "ntfsprogs-plus";
