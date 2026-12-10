@@ -306,7 +306,7 @@
     },
     "nix-auth": {
         "cargoLock": null,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "extract": null,
         "name": "nix-auth",
         "passthru": null,
@@ -318,12 +318,12 @@
             "name": null,
             "owner": "numtide",
             "repo": "nix-auth",
-            "rev": "f9bd1601e10c81d07c6cf408cfe751daebb6b7c3",
-            "sha256": "sha256-WGfbb0gBBUB20WTNmXKU6ECi/7683OpKOPq58+gR7h8=",
+            "rev": "513ab79b007a8ac472eb3a5dd3aac007b2856fd1",
+            "sha256": "sha256-jXcpyvlN4uhz3dBI0O1SrxqjUyaQ9MBSJ0x60fSvR5s=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "f9bd1601e10c81d07c6cf408cfe751daebb6b7c3"
+        "version": "513ab79b007a8ac472eb3a5dd3aac007b2856fd1"
     },
     "ntfsprogs-plus": {
         "cargoLock": null,
