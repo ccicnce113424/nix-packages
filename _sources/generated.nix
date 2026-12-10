@@ -24,26 +24,26 @@
   };
   dorion-git = {
     pname = "dorion-git";
-    version = "5d1d40040b62ff858b583525e572ff18dc4601ab";
+    version = "054e3e288ce180903a1eb377f6974e900e63327e";
     src = fetchFromGitHub {
       owner = "SpikeHD";
       repo = "Dorion";
-      rev = "5d1d40040b62ff858b583525e572ff18dc4601ab";
+      rev = "054e3e288ce180903a1eb377f6974e900e63327e";
       fetchSubmodules = false;
-      sha256 = "sha256-nNHzieUZL0khecOd1K6FqTWtzSUw6pxxUktc73vLbfY=";
+      sha256 = "sha256-dcRzSoQQWWT2A/d7ZE76n0w1E7fVFq5j2fWSzE3KqKw=";
     };
     cargoLock."src-tauri/Cargo.lock" = {
-      lockFile = ./. + "/sha256-nNHzieUZL0khecOd1K6FqTWtzSUw6pxxUktc73vLbfY=/src-tauri/Cargo.lock";
+      lockFile = ./. + "/sha256-dcRzSoQQWWT2A_d7ZE76n0w1E7fVFq5j2fWSzE3KqKw=/src-tauri/Cargo.lock";
       outputHashes = {
         "simple-websockets-0.1.6" = "sha256-iySzwntHw5Wf5HwKMBYL8mrMl7kjGZrZonL7/zrkeCo=";
-        "tauri-runtime-cef-0.1.0" = "sha256-U/ak4ipPGIAnVGuuBVTrVmTKoC75/Lo4vOL8RxUVQm0=";
+        "tauri-runtime-cef-0.1.0" = "sha256-SqrxDgmfXaWlr0zIOafqoa3ZtGwPFud+Hr/yWmGkSfw=";
         "livesplit-hotkey-0.8.0" = "sha256-iYAzlkYMEN2v4IhsnljWpUZkJO5CN1vcqz5thAJvbXc=";
         "tauri-plugin-shell-2.2.1" = "sha256-/0jPi8kbs+yfLVl5ckD3xcSpc+3KXb1K4xsgdfp0KOQ=";
         "window_titles-0.1.0" = "sha256-lk2T+6curAwqOUuQ8RtYCjX2ygGBgzt4ILBAMV+ql0w=";
         "rsrpc-0.29.0" = "sha256-7zS833bmy6JUjk4PqCENz6ikoTOtelcymXMi2pxD3V0=";
       };
     };
-    date = "2026-11-18";
+    date = "2026-12-09";
   };
   dxvk-gplall = {
     pname = "dxvk-gplall";
