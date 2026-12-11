@@ -163,15 +163,9 @@
   loveiwara = {
     pname = "loveiwara";
     version = "0.9.0";
-    src = fetchFromGitHub {
-      owner = "FoxSensei001";
-      repo = "LoveIwara";
-      rev = "0.9.0";
-      fetchSubmodules = false;
-      sha256 = "sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=";
-    };
-    extract = {
-      "pubspec.lock" = ./. + "/sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=/pubspec.lock";
+    src = fetchurl {
+      url = "https://github.com/FoxSensei001/LoveIwara/releases/download/0.9.0/i_iwara-linux-0.9.0.tar.gz.zip";
+      sha256 = "sha256-GGKsnQBwFi4XWA6GJYLCOF5vhJ3ugzxdRp6legWBIwA=";
     };
   };
   lyrica = {

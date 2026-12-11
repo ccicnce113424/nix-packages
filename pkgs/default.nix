@@ -125,8 +125,6 @@ lib.makeScope pkgs.newScope (
     loveiwara = self.callPackage ./loveiwara rec {
       sources = fetchedSrc.loveiwara;
       version = stableVersion sources;
-      pubspecLock = lib.importJSON ./loveiwara/pubspec.lock.json;
-      gitHashes = lib.importJSON ./loveiwara/git-hashes.json;
     };
 
     lxgw-wenkai-gb = self.callPackage ./lxgw-wenkai-gb/package.nix { };
