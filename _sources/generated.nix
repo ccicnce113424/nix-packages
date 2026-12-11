@@ -55,21 +55,21 @@
   };
   fast-nix-gc = {
     pname = "fast-nix-gc";
-    version = "387951197d3a9ad4900bf330fb543248b9f9a0a7";
+    version = "aa50b1e254d7f1fbd196f1b6723bbb684560992e";
     src = fetchFromGitHub {
       owner = "Mic92";
       repo = "fast-nix-gc";
-      rev = "387951197d3a9ad4900bf330fb543248b9f9a0a7";
+      rev = "aa50b1e254d7f1fbd196f1b6723bbb684560992e";
       fetchSubmodules = false;
-      sha256 = "sha256-JPUQCgDBC/4mem3VK7+oUmsBAbeVhMaz4vqhW8rED2s=";
+      sha256 = "sha256-KP6IcjC9E5OBQj8jpAunmFTrcBB/kHcN+8IjoV7Dn2E=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-JPUQCgDBC_4mem3VK7+oUmsBAbeVhMaz4vqhW8rED2s=/Cargo.lock";
+      lockFile = ./. + "/sha256-KP6IcjC9E5OBQj8jpAunmFTrcBB_kHcN+8IjoV7Dn2E=/Cargo.lock";
       outputHashes = {
         "harmonia-file-core-3.1.0" = "sha256-YklzRujFo5lvFsdLoedE6OL6OvSwNk/nfwlGxulyTS4=";
       };
     };
-    date = "2026-12-01";
+    date = "2026-12-10";
   };
   flake-linter = {
     pname = "flake-linter";
