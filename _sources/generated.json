@@ -254,7 +254,7 @@
         "cargoLock": null,
         "date": null,
         "extract": {
-            "pubspec.lock": "sha256-FB7HUpDNjVcwAx65hjOpZUT5hHDhnLEaeUTm8Xufwes=/pubspec.lock"
+            "pubspec.lock": "sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=/pubspec.lock"
         },
         "name": "loveiwara",
         "passthru": null,
@@ -266,12 +266,12 @@
             "name": null,
             "owner": "FoxSensei001",
             "repo": "LoveIwara",
-            "rev": "0.6.1",
-            "sha256": "sha256-FB7HUpDNjVcwAx65hjOpZUT5hHDhnLEaeUTm8Xufwes=",
+            "rev": "0.9.0",
+            "sha256": "sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "0.6.1"
+        "version": "0.9.0"
     },
     "lyrica": {
         "cargoLock": {

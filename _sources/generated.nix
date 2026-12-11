@@ -162,16 +162,16 @@
   };
   loveiwara = {
     pname = "loveiwara";
-    version = "0.6.1";
+    version = "0.9.0";
     src = fetchFromGitHub {
       owner = "FoxSensei001";
       repo = "LoveIwara";
-      rev = "0.6.1";
+      rev = "0.9.0";
       fetchSubmodules = false;
-      sha256 = "sha256-FB7HUpDNjVcwAx65hjOpZUT5hHDhnLEaeUTm8Xufwes=";
+      sha256 = "sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=";
     };
     extract = {
-      "pubspec.lock" = ./. + "/sha256-FB7HUpDNjVcwAx65hjOpZUT5hHDhnLEaeUTm8Xufwes=/pubspec.lock";
+      "pubspec.lock" = ./. + "/sha256-2V3sJ29DcboLQBsHO+PDSXUA3oyis04MfnIYAKGLPCw=/pubspec.lock";
     };
   };
   lyrica = {
