@@ -173,23 +173,6 @@ lib.makeScope pkgs.newScope (
       version = unstableVersion sources "1.7";
     };
 
-    pixes = self.callPackage ./pixes rec {
-      sources = fetchedSrc.pixes;
-
-      version = stableVersion sources;
-
-      pubspecLock = lib.importJSON ./pixes/pubspec.lock.json;
-      gitHashes = lib.importJSON ./pixes/git-hashes.json;
-    };
-
-    pixes-git = self.callPackage ./pixes rec {
-      sources = fetchedSrc.pixes-git;
-      version = unstableVersion sources self.pixes.version;
-      pubspecLock = lib.importJSON ./pixes/git/pubspec.lock.json;
-      gitHashes = lib.importJSON ./pixes/git/git-hashes.json;
-      updateScript = [ ./pixes/update-git.sh ];
-    };
-
     pwasio = self.callPackage ./pwasio rec {
       sources = fetchedSrc.pwasio;
       version = unstableVersion sources 0;
