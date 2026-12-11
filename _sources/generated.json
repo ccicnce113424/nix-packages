@@ -32,7 +32,7 @@
     "dorion-git": {
         "cargoLock": {
             "src-tauri/Cargo.lock": [
-                "sha256-dcRzSoQQWWT2A_d7ZE76n0w1E7fVFq5j2fWSzE3KqKw=/src-tauri/Cargo.lock",
+                "sha256-ROxeOxjlANem79STsLUNy0mV6EbJo6KepoED0GWHios=/src-tauri/Cargo.lock",
                 {
                     "livesplit-hotkey-0.8.0": "sha256-iYAzlkYMEN2v4IhsnljWpUZkJO5CN1vcqz5thAJvbXc=",
                     "rsrpc-0.29.0": "sha256-7zS833bmy6JUjk4PqCENz6ikoTOtelcymXMi2pxD3V0=",
@@ -43,7 +43,7 @@
                 }
             ]
         },
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "extract": null,
         "name": "dorion-git",
         "passthru": null,
@@ -55,12 +55,12 @@
             "name": null,
             "owner": "SpikeHD",
             "repo": "Dorion",
-            "rev": "054e3e288ce180903a1eb377f6974e900e63327e",
-            "sha256": "sha256-dcRzSoQQWWT2A/d7ZE76n0w1E7fVFq5j2fWSzE3KqKw=",
+            "rev": "ecf5df7921ad767214b983c10f0bd0be265fc2b4",
+            "sha256": "sha256-ROxeOxjlANem79STsLUNy0mV6EbJo6KepoED0GWHios=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "054e3e288ce180903a1eb377f6974e900e63327e"
+        "version": "ecf5df7921ad767214b983c10f0bd0be265fc2b4"
     },
     "dxvk-gplall": {
         "cargoLock": null,
