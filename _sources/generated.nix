@@ -281,34 +281,6 @@
     };
     date = "2026-12-11";
   };
-  pixes = {
-    pname = "pixes";
-    version = "v1.2.3";
-    src = fetchFromGitHub {
-      owner = "pixes-app";
-      repo = "pixes";
-      rev = "v1.2.3";
-      fetchSubmodules = false;
-      sha256 = "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=";
-    };
-    extract = {
-      "pubspec.lock" = ./. + "/sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=/pubspec.lock";
-    };
-  };
-  pixes-git = {
-    pname = "pixes-git";
-    version = "d838c553d3679b003c53ea456ef53f0f1db882a3";
-    src = fetchFromGitHub {
-      owner = "pixes-app";
-      repo = "pixes";
-      rev = "d838c553d3679b003c53ea456ef53f0f1db882a3";
-      fetchSubmodules = false;
-      sha256 = "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=";
-    };
-    extract = {
-      "pubspec.lock" = ./. + "/sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=/pubspec.lock";
-    };date = "2026-07-12";
-  };
   pwasio = {
     pname = "pwasio";
     version = "29abcfb1c19cea61f79b72be3db3efc0057af4e4";

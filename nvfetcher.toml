@@ -92,16 +92,6 @@ src.github = "bggRGjQaUbCoE/PiliPlus"
 fetch.git = "https://gitlab.freedesktop.org/pipewire/pipewire.git"
 src.git = "https://gitlab.freedesktop.org/pipewire/pipewire.git"
 
-[pixes]
-extract = ["pubspec.lock"]
-fetch.github = "pixes-app/pixes"
-src.github = "pixes-app/pixes"
-
-[pixes-git]
-extract = ["pubspec.lock"]
-fetch.github = "pixes-app/pixes"
-src.git = "https://github.com/pixes-app/pixes"
-
 [pwasio]
 fetch.github = "golfiros/pwasio"
 src.git = "https://github.com/golfiros/pwasio"

@@ -442,52 +442,6 @@
         },
         "version": "ad6efbe2525c327ec6bfa277cd7c40641d96971e"
     },
-    "pixes": {
-        "cargoLock": null,
-        "date": null,
-        "extract": {
-            "pubspec.lock": "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=/pubspec.lock"
-        },
-        "name": "pixes",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "pixes-app",
-            "repo": "pixes",
-            "rev": "v1.2.3",
-            "sha256": "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v1.2.3"
-    },
-    "pixes-git": {
-        "cargoLock": null,
-        "date": "2026-07-12",
-        "extract": {
-            "pubspec.lock": "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=/pubspec.lock"
-        },
-        "name": "pixes-git",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "pixes-app",
-            "repo": "pixes",
-            "rev": "d838c553d3679b003c53ea456ef53f0f1db882a3",
-            "sha256": "sha256-53tHvGF+GIkoLXeH4m3rNXYX7vI6PFTCZHpBWQ6R4nQ=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "d838c553d3679b003c53ea456ef53f0f1db882a3"
-    },
     "pwasio": {
         "cargoLock": null,
         "date": "2026-06-10",
