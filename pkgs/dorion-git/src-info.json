@@ -1,8 +1,8 @@
 {
-  "version": "ecf5df7921ad767214b983c10f0bd0be265fc2b4",
-  "hash": "sha256-qH1FZLtzxfRjlTvdaQ9OuYdAyqUOnofsYQcqG7ilW50=",
-  "sourceSha256": "sha256-ROxeOxjlANem79STsLUNy0mV6EbJo6KepoED0GWHios=",
-  "upstreamVersion": "7.0.1",
+  "version": "27537bc2d0016c52fe64f3c5fa8376467a211ff2",
+  "hash": "sha256-/1554bymA80RKfOsTye7MASgjQDTISuOr4NjlMOhohI=",
+  "sourceSha256": "sha256-C82GrKjp/4dT1EJGlTu8G6iuQvA/CDQU7CZi9Nc8pok=",
+  "upstreamVersion": "7.1.0",
   "cef": {
     "version": "146.0.11",
     "gitRevision": "3a0fcf1",
