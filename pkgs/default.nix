@@ -21,8 +21,6 @@ lib.makeScope pkgs.newScope (
   self:
   {
     # keep-sorted start block=yes newline_separated=yes
-    algermusicplayer = self.callPackage ./algermusicplayer { inherit fetchedSrc; };
-
     avm = self.callPackage ./avm { };
 
     bald = mkBald pkgs;
