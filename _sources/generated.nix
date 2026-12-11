@@ -6,22 +6,6 @@
   dockerTools,
 }:
 {
-  algermusicplayer-arm = {
-    pname = "algermusicplayer-arm";
-    version = "5.1.0";
-    src = fetchurl {
-      url = "https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-linux-arm64.AppImage";
-      sha256 = "sha256-WaBw7pSstFxqTY6X41iojsJl4KEc5rEWVA3Z5+VqRBc=";
-    };
-  };
-  algermusicplayer-x86 = {
-    pname = "algermusicplayer-x86";
-    version = "5.1.0";
-    src = fetchurl {
-      url = "https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-linux-x86_64.AppImage";
-      sha256 = "sha256-nYMDNSpyyCHRKIBhP++sA7FmodSHBUwRSPEM8yLFaF0=";
-    };
-  };
   dorion-git = {
     pname = "dorion-git";
     version = "ecf5df7921ad767214b983c10f0bd0be265fc2b4";
