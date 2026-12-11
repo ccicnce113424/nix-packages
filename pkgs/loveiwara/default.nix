@@ -5,6 +5,7 @@
   gitHashes,
   lib,
   flutter347,
+  callPackage,
   makeDesktopItem,
   copyDesktopItems,
   autoPatchelfHook,
@@ -21,6 +22,8 @@ flutter.buildFlutterApplication {
   inherit version pubspecLock gitHashes;
 
   passthru.updateScript = [ ./update.sh ];
+
+  customSourceBuilders.sqlite3 = callPackage ./sqlite3.nix { };
 
   desktopItems = [
     (makeDesktopItem {
