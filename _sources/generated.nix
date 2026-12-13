@@ -299,21 +299,21 @@
   };
   splayer-next-dev = {
     pname = "splayer-next-dev";
-    version = "bf00658e96e84a20c9307f8797f5918c025fb8b0";
+    version = "7ac1d8224d82de54b675f3ee155be12f47ce6372";
     src = fetchFromGitHub {
       owner = "SPlayer-Dev";
       repo = "SPlayer-Next";
-      rev = "bf00658e96e84a20c9307f8797f5918c025fb8b0";
+      rev = "7ac1d8224d82de54b675f3ee155be12f47ce6372";
       fetchSubmodules = false;
-      sha256 = "sha256-ogPEttWvTDQ4ofQLFv2qRUZyJAay1EMgux157x+ifoM=";
+      sha256 = "sha256-txCGveBi+GrH6cfl2yPptvxC/py1G+tCG6K37Y3LTB4=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-ogPEttWvTDQ4ofQLFv2qRUZyJAay1EMgux157x+ifoM=/Cargo.lock";
+      lockFile = ./. + "/sha256-txCGveBi+GrH6cfl2yPptvxC_py1G+tCG6K37Y3LTB4=/Cargo.lock";
       outputHashes = {
         "ffmpeg_audio-0.4.0" = "sha256-sUDVvR61i+ZKfB3TlifQfiWYJ9F9rzCHP++p7ZkvYhc=";
       };
     };
-    date = "2026-12-11";
+    date = "2026-12-12";
   };
   svt-av1-essential = {
     pname = "svt-av1-essential";
