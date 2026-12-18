@@ -250,16 +250,16 @@
   };
   rayburst-beta = {
     pname = "rayburst-beta";
-    version = "v4.1.4-beta.3";
+    version = "v4.1.4";
     src = fetchFromGitHub {
       owner = "AnInsomniacy";
       repo = "rayburst";
-      rev = "v4.1.4-beta.3";
+      rev = "v4.1.4";
       fetchSubmodules = false;
-      sha256 = "sha256-L1X2jeCa+xO9JLT5x3VcUgDNrnNiqyEY6i+Asd7WJDw=";
+      sha256 = "sha256-TfGCkAsvYO7ifgJopWwlVMZEy7/OWmju0J8dN5oEl2A=";
     };
     cargoLock."src-tauri/Cargo.lock" = {
-      lockFile = ./. + "/sha256-L1X2jeCa+xO9JLT5x3VcUgDNrnNiqyEY6i+Asd7WJDw=/src-tauri/Cargo.lock";
+      lockFile = ./. + "/sha256-TfGCkAsvYO7ifgJopWwlVMZEy7_OWmju0J8dN5oEl2A=/src-tauri/Cargo.lock";
       outputHashes = {
         
       };
