@@ -5,7 +5,6 @@
   ebpfRustPlatform ? rustPlatform,
   cargo,
   rustc,
-  rustLibVendorSrc,
   fetchFromGitHub,
   bpf-linker,
   cmake,
@@ -69,7 +68,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
     # -Z build-std resolves std deps through vendored-sources, so symlink the rust-src subset
     postPatch = ''
-      for crate in ${rustLibVendorSrc}/*; do
+      for crate in ${ebpfRustPlatform.rustLibVendorSrc}/*; do
         name=$(basename "$crate")
         [ -e "$cargoDepsCopy/source-registry-0/$name" ] ||
           ln -s "$crate" "$cargoDepsCopy/source-registry-0/$name"
