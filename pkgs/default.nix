@@ -77,7 +77,12 @@ lib.makeScope pkgs.newScope (
       inherit (pkgs) nix-update-script;
     };
 
-    honk-core = self.callPackage ./honk-core/package.nix { };
+    honk-core = self.callPackage ./honk-core/package.nix {
+      # honk-core needs Rust 1.100 (`Default for Once`)
+      # eBPF stays on the default platform to match the shared rust-src
+      rustPlatform = pkgs.rust_1_100.packages.stable.rustPlatform;
+      ebpfRustPlatform = pkgs.rustPlatform;
+    };
 
     jj-lsp = self.callPackage ./jj-lsp rec {
       sources = fetchedSrc.jj-lsp;
