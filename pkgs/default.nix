@@ -16,8 +16,6 @@ lib.makeScope pkgs.newScope (
   self:
   {
     # keep-sorted start block=yes newline_separated=yes
-    avm = self.callPackage ./avm { };
-
     daed = self.callPackage ./daed/package.nix { };
 
     dav2d = self.callPackage ./dav2d/package.nix { };
