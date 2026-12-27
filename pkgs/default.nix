@@ -186,6 +186,8 @@ lib.makeScope pkgs.newScope (
 
     svt-av1-hdr = self.callPackage ./svt-av1-hdr/package.nix { stdenv = customStdenv; };
 
+    svt-av2 = self.callPackage ./svt-av2/package.nix { stdenv = customStdenv; };
+
     udfclient = self.callPackage ./udfclient/package.nix { };
 
     uosc-danmaku-git = pkgs.mpvScripts.callPackage ./uosc-danmaku-git/default.nix rec {
