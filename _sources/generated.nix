@@ -193,16 +193,16 @@
   };
   piliplus = {
     pname = "piliplus";
-    version = "2.2.2-pre2";
+    version = "2.2.2-pre3";
     src = fetchFromGitHub {
       owner = "bggRGjQaUbCoE";
       repo = "PiliPlus";
-      rev = "2.2.2-pre2";
+      rev = "2.2.2-pre3";
       fetchSubmodules = false;
-      sha256 = "sha256-RVZUZWyRQ5f6lrWVF26Kz2/qqplZUu+disfCmwHk8Fg=";
+      sha256 = "sha256-W7xFNnb48rTbRuZ5Wz4KbUxQH75Hl//s8oCsCQISkYk=";
     };
     extract = {
-      "pubspec.lock" = ./. + "/sha256-RVZUZWyRQ5f6lrWVF26Kz2_qqplZUu+disfCmwHk8Fg=/pubspec.lock";
+      "pubspec.lock" = ./. + "/sha256-W7xFNnb48rTbRuZ5Wz4KbUxQH75Hl__s8oCsCQISkYk=/pubspec.lock";
     };
   };
   pipewire-bluez5-lhdc-git = {
