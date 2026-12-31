@@ -304,7 +304,7 @@
         "cargoLock": null,
         "date": null,
         "extract": {
-            "pubspec.lock": "sha256-RVZUZWyRQ5f6lrWVF26Kz2_qqplZUu+disfCmwHk8Fg=/pubspec.lock"
+            "pubspec.lock": "sha256-W7xFNnb48rTbRuZ5Wz4KbUxQH75Hl__s8oCsCQISkYk=/pubspec.lock"
         },
         "name": "piliplus",
         "passthru": null,
@@ -316,12 +316,12 @@
             "name": null,
             "owner": "bggRGjQaUbCoE",
             "repo": "PiliPlus",
-            "rev": "2.2.2-pre2",
-            "sha256": "sha256-RVZUZWyRQ5f6lrWVF26Kz2/qqplZUu+disfCmwHk8Fg=",
+            "rev": "2.2.2-pre3",
+            "sha256": "sha256-W7xFNnb48rTbRuZ5Wz4KbUxQH75Hl//s8oCsCQISkYk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "2.2.2-pre2"
+        "version": "2.2.2-pre3"
     },
     "pipewire-bluez5-lhdc-git": {
         "cargoLock": null,
