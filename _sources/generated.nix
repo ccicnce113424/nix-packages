@@ -300,15 +300,15 @@
   };
   uosc-danmaku-git = {
     pname = "uosc-danmaku-git";
-    version = "bba21943a34927982af8c6def08c10fb507d9c1a";
+    version = "a7dafdb9fb67e2b35f782e637167c8e82cb26419";
     src = fetchFromGitHub {
       owner = "Tony15246";
       repo = "uosc_danmaku";
-      rev = "bba21943a34927982af8c6def08c10fb507d9c1a";
+      rev = "a7dafdb9fb67e2b35f782e637167c8e82cb26419";
       fetchSubmodules = false;
-      sha256 = "sha256-VyMcU3hbgvs8Jjq2OehDTVJyuaGPafWvOUvcdfUPY3I=";
+      sha256 = "sha256-+6DZkFbVr7sNKCUtfgmXL7vtlvN10wFAikulEciQFQg=";
     };
-    date = "2026-12-29";
+    date = "2027-01-01";
   };
   waywallen-bin = {
     pname = "waywallen-bin";
