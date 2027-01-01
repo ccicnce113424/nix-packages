@@ -17,13 +17,13 @@
     "fast-nix-gc": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-WAp8aaPEaaFMOWQHl_Z52kaxgN6hGRp6KniGzMKQmjE=/Cargo.lock",
+                "sha256-wZjGXb2tfRKtExm30lKqximKGcRYCM42ZDhTIuw0Jcs=/Cargo.lock",
                 {
                     "harmonia-file-core-3.1.0": "sha256-YklzRujFo5lvFsdLoedE6OL6OvSwNk/nfwlGxulyTS4="
                 }
             ]
         },
-        "date": "2026-12-17",
+        "date": "2026-12-31",
         "extract": null,
         "name": "fast-nix-gc",
         "passthru": null,
@@ -35,12 +35,12 @@
             "name": null,
             "owner": "Mic92",
             "repo": "fast-nix-gc",
-            "rev": "5d552a66cc7bf355a5381696c133248cb2d6a24e",
-            "sha256": "sha256-WAp8aaPEaaFMOWQHl/Z52kaxgN6hGRp6KniGzMKQmjE=",
+            "rev": "16fdb8e0970035ef610def352ff8e23a4e265c49",
+            "sha256": "sha256-wZjGXb2tfRKtExm30lKqximKGcRYCM42ZDhTIuw0Jcs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "5d552a66cc7bf355a5381696c133248cb2d6a24e"
+        "version": "16fdb8e0970035ef610def352ff8e23a4e265c49"
     },
     "flake-linter": {
         "cargoLock": null,
