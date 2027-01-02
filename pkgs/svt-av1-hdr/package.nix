@@ -8,7 +8,7 @@
   yasm,
   libdovi,
   hdr10plus,
-  gitUpdater,
+  nix-update-script,
 }:
 
 stdenv.mkDerivation (finalAttrs: {
@@ -59,7 +59,7 @@ stdenv.mkDerivation (finalAttrs: {
     prependToVar cmakeFlags "-DCMAKE_CXX_COMPILER_RANLIB=$(command -v $RANLIB)"
   '';
 
-  passthru.updateScript = gitUpdater { rev-prefix = "v"; };
+  passthru.updateScript = nix-update-script { };
 
   meta = {
     homepage = "https://github.com/juliobbv-p/svt-av1-hdr";
